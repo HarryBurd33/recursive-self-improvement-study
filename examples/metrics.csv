@@ -1,0 +1,13 @@
+pair,arm,checkpoint,value
+p1,a,early,9
+p1,b,early,7
+p1,a,late,6
+p1,b,late,5
+p2,a,early,8
+p2,b,early,10
+p2,a,late,4
+p2,b,late,9
+p3,a,early,6
+p3,b,early,6
+p3,a,late,5
+p3,b,late,4

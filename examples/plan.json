@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "stage": "pilot",
+  "metric": "error",
+  "prefer": "lower",
+  "pairs": [
+    "p1",
+    "p2",
+    "p3"
+  ],
+  "arms": [
+    "a",
+    "b"
+  ],
+  "checkpoints": [
+    "early",
+    "late"
+  ],
+  "left": "a",
+  "right": "b",
+  "contrast": "change_in_difference",
+  "table_sha256": "1ae17486ed9bd38c61cf527acace7fcad3225cdc79e8dfd1a7655ed96254b61c",
+  "draws_sha256": "f12d5e0f1c3ba8a222aead9107bac3530aae26309c51fe26f4f550deff38d4d7",
+  "resamples": 27
+}
